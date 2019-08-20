@@ -14,13 +14,13 @@ Each section has its own commands.
 ## Customizing Settings
 The config.int is the default config and can't be changed
 
-`[store]`
-`items = ["bread", "candy", "apple", "chips", "milk", "cookies", "pop-tart"]`
-`wholesale = ["1",".1",".5",".2",".5","2", ".50"]`
-`cost = ["2",".5","1","2","3","5", "2.50"]`
-`chances = [10, 20, 27, 84, 82, 73, 80]`
-`rent = 150`
-
+`[store]
+items = ["bread", "candy", "apple", "chips", "milk", "cookies", "pop-tart"]
+wholesale = ["1",".1",".5",".2",".5","2", ".50"]
+cost = ["2",".5","1","2","3","5", "2.50"]
+chances = [10, 20, 27, 84, 82, 73, 80]
+rent = 150
+`
 Above is the default settings.
 
 Items must be as shown. You can add as many items as you want, but it might be odd when playing the game.
