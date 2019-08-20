@@ -18,17 +18,21 @@ The config.int is the default config and can't be changed
 
 Items must be as shown. You can add as many items as you want, but it might be odd when playing the game.
 
+
 `wholesale = ["1",".1",".5",".2",".5","2", ".50"]`
 
 Wholesale is the price that you would pay for when playing.
+
 
 `cost = ["2",".5","1","2","3","5", "2.50"]`
 
 Cost is the price that customers would pay for.
 
+
 `chances = [10, 20, 27, 84, 82, 73, 80]`
 
 Chances are the chance that the item would be selected. (Might have coded wrong, still works)
+
 
 `rent = 150`
 
